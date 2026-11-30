@@ -1,0 +1,14 @@
+{
+  "name": "webtoolsrealm-seo",
+  "displayName": "SEO Toolkit by Web Tools Realm",
+  "version": "1.0.0",
+  "description": "Technical SEO audits, meta tag checks, site health, redirect maps, schema markup, content briefs and AdSense readiness as slash commands and agents. By Web Tools Realm.",
+  "author": {
+    "name": "Web Tools Realm",
+    "url": "https://webtoolsrealm.com"
+  },
+  "homepage": "https://webtoolsrealm.com",
+  "repository": "https://github.com/webtoolsrealm/seo-toolkit",
+  "license": "MIT",
+  "keywords": ["seo", "technical-seo", "schema", "redirects", "ssl", "meta-tags", "adsense", "content"]
+}
