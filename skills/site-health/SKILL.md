@@ -14,7 +14,7 @@ Check `$ARGUMENTS`. If nothing was given, ask for a domain. Run the commands bel
    `curl -s -o /dev/null -L -w "status=%{http_code} time=%{time_total}s final=%{url_effective} redirects=%{num_redirects}\n" https://example.com`
    (On Windows PowerShell use `curl.exe` and `-o NUL`.)
 2. **Redirect chain**: run `curl -sIL http://example.com` and read each `HTTP/` line and `location:` header. Also check `http://www.`, `https://www.` and `https://` variants. All should reach one final URL in a single hop.
-3. **SSL certificate**: `curl -svI https://example.com -o /dev/null 2>&1` and read `expire date`, `issuer` and the TLS version. Work out days left from today's date. If `openssl` is available, `echo | openssl s_client -connect example.com:443 -servername example.com 2>/dev/null | openssl x509 -noout -dates -issuer` is more exact.
+3. **SSL certificate**: run `curl -svI https://example.com -o /dev/null` and read the certificate details from the verbose output: `expire date`, `issuer` and the TLS version. Work out the days left from today's date.
 4. **Compression**: `curl -sI -H "Accept-Encoding: gzip, br" https://example.com` and look for `content-encoding`.
 5. **Security headers**: from the same headers, check for `strict-transport-security`, `content-security-policy`, `x-content-type-options`, `x-frame-options`, `referrer-policy`, `permissions-policy`. Also note `server` or `x-powered-by` headers that reveal software versions.
 6. **DNS**: `nslookup -type=A example.com`, then `-type=AAAA`, `-type=MX`, `-type=NS`, `-type=TXT`.
