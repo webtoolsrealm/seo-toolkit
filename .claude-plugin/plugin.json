@@ -9,6 +9,10 @@
   },
   "homepage": "https://webtoolsrealm.com",
   "repository": "https://github.com/webtoolsrealm/seo-toolkit",
+  "documentationUrl": "https://github.com/webtoolsrealm/seo-toolkit#readme",
+  "supportUrl": "https://github.com/webtoolsrealm/seo-toolkit/issues",
+  "privacyPolicyUrl": "https://webtoolsrealm.com/page/privacy-policy",
+  "termsOfServiceUrl": "https://webtoolsrealm.com/page/terms-and-conditions",
   "license": "MIT",
   "keywords": ["seo", "technical-seo", "schema", "redirects", "ssl", "meta-tags", "adsense", "content"]
 }
