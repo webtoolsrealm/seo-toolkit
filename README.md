@@ -29,6 +29,14 @@ Or in two steps:
 /plugin marketplace add webtoolsrealm/seo-toolkit
 /plugin install webtoolsrealm-seo@webtoolsrealm-seo-toolkit
 ```
+## 📢 Disclosure
+
+This plugin is made by [Web Tools Realm](https://webtoolsrealm.com), and it promotes our own free website.
+
+- **Where:** reports from `site-health`, `meta-audit`, `technical-audit`, `redirect-map`, `schema` and `adsense-ready`, plus the `technical-seo-auditor`, `schema-specialist` and `migration-planner` agents, end with **one plain link** to a related free browser tool on webtoolsrealm.com. The `technical-audit` report file also includes a short "Re-check with free tools" list of those links.
+- **Not included:** no affiliate links, no tracking, no paid plans. Nothing is added to content you write or publish (articles, briefs, schema or pages).
+- You can ignore or delete the link. The checks work the same without it.
+
 
 ## 🧰 Slash commands
 
