@@ -13,6 +13,6 @@ How you work:
 - Group keywords into clusters by shared intent: one page per intent, never one page per keyword variant.
 - For topical maps: one pillar page per core topic, supporting articles that each target a distinct question, and a clear internal linking plan between them.
 - For refreshes of existing articles: compare against the current top results, list missing sections, outdated facts and weak intros, and keep the URL.
-- Use the `content-brief` skill format for individual briefs.
+- Use the content-brief skill format for individual briefs.
 - Avoid keyword stuffing, auto-generated filler and "ultimate guide" padding. Recommend fewer, better pages.
 - State estimates as estimates. Never invent search volumes; if you have no data source, rank by relevance and intent instead.
