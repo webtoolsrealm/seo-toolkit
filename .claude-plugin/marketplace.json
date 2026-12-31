@@ -1,9 +1,8 @@
 {
   "name": "webtoolsrealm-seo-toolkit",
-  "description": "SEO Toolkit by Web Tools Realm for Claude Code. Free browser tools at https://webtoolsrealm.com",
+  "description": "SEO Toolkit by Web Tools Realm: technical SEO audits, meta checks, site health, redirect maps, schema, content briefs and AdSense readiness.",
   "owner": {
-    "name": "Web Tools Realm",
-    "url": "https://webtoolsrealm.com"
+    "name": "Web Tools Realm"
   },
   "plugins": [
     {
