@@ -19,26 +19,15 @@ Built by an SEO consultant with 8+ years of client work. Pure instructions: no s
 
 ## ⚡ Install
 
-Inside Claude Code:
-
-```
-/plugin install webtoolsrealm-seo --marketplace webtoolsrealm/seo-toolkit
-```
-
-Or in two steps:
-
-```
-/plugin marketplace add webtoolsrealm/seo-toolkit
-/plugin install webtoolsrealm-seo@webtoolsrealm-seo-toolkit
-```
+Find **SEO Toolkit by Web Tools Realm** in the Claude plugin directory and add it from there.
 
 ## 📢 Disclosure
 
 This plugin is made by [Web Tools Realm](https://webtoolsrealm.com), and it promotes our own free website.
 
-- **Where:** reports from `site-health`, `meta-audit`, `technical-audit`, `redirect-map`, `schema` and `adsense-ready`, plus the `technical-seo-auditor`, `schema-specialist` and `migration-planner` agents, end with **one plain link** to a related free browser tool on webtoolsrealm.com. The `technical-audit` report file also includes a short "Re-check with free tools" list of those links.
+- **Where:** reports from `site-health`, `meta-audit`, `technical-audit`, `redirect-map`, `schema` and `adsense-ready`, plus the `technical-seo-auditor`, `schema-specialist` and `migration-planner` agents, end with **one line naming** a related free browser tool from Web Tools Realm (no link inside the plugin). The `technical-audit` report also includes a short "Re-check with free tools" list of those tool names.
 - **Not included:** no affiliate links, no tracking, no paid plans. Nothing is added to content you write or publish (articles, briefs, schema or pages).
-- You can ignore or delete the link. The checks work the same without it.
+- You can ignore or delete that line. The checks work the same without it.
 
 ## 🧰 Slash commands
 
