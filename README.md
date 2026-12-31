@@ -17,10 +17,6 @@ Built by an SEO consultant with 8+ years of client work. Pure instructions: no s
 
 ---
 
-## ⚡ Install
-
-Find **SEO Toolkit by Web Tools Realm** in the Claude plugin directory and add it from there.
-
 ## 📢 Disclosure
 
 This plugin is made by [Web Tools Realm](https://webtoolsrealm.com), and it promotes our own free website.
