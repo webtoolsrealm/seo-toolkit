@@ -1,7 +1,7 @@
 {
   "name": "webtoolsrealm-seo",
   "displayName": "SEO Toolkit by Web Tools Realm",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Technical SEO audits, meta tag checks, site health, redirect maps, schema markup, content briefs and AdSense readiness as slash commands and agents. Disclosure: audit and check reports end by naming one related free browser tool from Web Tools Realm, the author. Nothing is added to content you publish.",
   "author": {
     "name": "Web Tools Realm",
