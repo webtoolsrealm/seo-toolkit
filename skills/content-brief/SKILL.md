@@ -6,7 +6,7 @@ argument-hint: <target keyword> [site URL]
 
 # SEO content brief
 
-Create a brief for the keyword in `$ARGUMENTS`. If a site URL is included, use it for internal link suggestions. Delegate to the `content-strategist` agent for large batches.
+Create a brief for the keyword the user gave. If a site URL is included, use it for internal link suggestions. Delegate to the content-strategist agent for large batches.
 
 ## Steps
 
@@ -15,7 +15,7 @@ Create a brief for the keyword in `$ARGUMENTS`. If a site URL is included, use i
 3. **Questions**: collect "People also ask"-style questions and real questions from forums.
 4. **Internal links**: if a site was given, find 3 to 6 relevant existing pages to link to and from.
 
-## Write `brief-<keyword-slug>.md`
+## Write the brief to a Markdown file named after the keyword
 
 - Target keyword, 5 to 10 secondary keywords, intent, recommended format and word count range (based on what ranks, not a fixed number)
 - 3 title options (30 to 60 characters) and 2 meta descriptions (70 to 160 characters)
@@ -23,7 +23,7 @@ Create a brief for the keyword in `$ARGUMENTS`. If a site URL is included, use i
 - Full outline: H1, H2s and H3s, with 1 to 2 lines per section on what to cover
 - Questions to answer (FAQ section)
 - Entities and terms to mention
-- Internal links (anchor → URL)
+- Internal links (anchor text and target page)
 - The unique angle, and what would make this page better than what ranks now
 - Schema to add (Article plus FAQPage if there's a FAQ)
 
